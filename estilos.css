@@ -149,7 +149,7 @@ body:has(.mesa) .sello-giro{bottom:auto;top:92px}
 .alacena-intro .pestanas button{font-size:19px;min-height:44px;padding:6px 2px;white-space:nowrap}
 .mesa-ayuda{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:15;margin:0;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,#14211b 78%,transparent);color:#f1eadc;pointer-events:none;white-space:nowrap}
 .indice-alacena{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (max-width:640px){body:has(.mesa) .sello-giro{top:104px}.mesa-ayuda{top:96px;font-size:12px}.alacena-intro{bottom:12px;padding:8px 14px 4px}.alacena-intro h1{font-size:20px}}
+@media (max-width:640px){body:has(.mesa) .sello-giro{display:none}.lienzo{zoom:.7}.mesa-ayuda{top:96px;font-size:12px}.alacena-intro{bottom:12px;padding:8px 14px 4px}.alacena-intro h1{font-size:20px}}
 :root{--barro:#8a3b26}
 @media (prefers-color-scheme:dark){:root{--barro:#6b2e1f}}
 .sello-giro{position:fixed;right:18px;bottom:18px;width:108px;height:108px;border-radius:50%;background:var(--hoja);color:var(--sobre-hoja);z-index:30;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);text-decoration:none}
