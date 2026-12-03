@@ -152,6 +152,8 @@ section.dividido p,section.dividido .datos span{color:var(--sobre-hoja);opacity:
 .circulo .frente{transform:rotate(6deg) translate(8%,4%)}
 @media (max-width:760px){.narrativa{grid-template-columns:1fr;gap:28px;padding:48px 0;text-align:center}}
 .app{margin-top:72px}
+.narrativa{overflow:hidden}
+html,body{overflow-x:clip}
 header.sitio .barra{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
 .barra nav.principal{margin-left:0;max-width:none;overflow:visible}
 .barra nav.izq{justify-content:flex-start}
