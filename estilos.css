@@ -58,7 +58,10 @@ h3{font-size:20px;margin:0 0 4px}
 .cifras span{font:15px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--tenue)}
 @media (max-width:640px){.cifras{grid-template-columns:1fr}.cifras div+div{border-left:0;border-top:1px solid var(--borde);padding-left:0}}
 .manifiesto{font-size:clamp(20px,2.6vw,24px);line-height:1.5;max-width:34em;margin:28px 0 0}
-.app{background:var(--hoja);color:var(--sobre-hoja);border-radius:8px;padding:36px;margin-top:56px}
+.app{background:var(--hoja);color:var(--sobre-hoja);border-radius:8px;padding:60px 36px 36px;margin-top:56px;position:relative;overflow:hidden}
+.app::before{content:"";position:absolute;left:0;right:0;top:0;height:24px;background:url(img/pasta.webp) 0 0/48px 48px}
+.cenefa{height:14px;background:url(img/cenefa.webp) 0 0/84px 14px repeat-x;margin:64px 0 0}
+.cenefa + h2{margin-top:28px}
 .app h2{margin-top:0}
 .app p{opacity:.9}
 .app a{color:var(--sobre-hoja)}
@@ -88,7 +91,7 @@ summary{cursor:pointer;font-weight:700}
 details p{margin:10px 0 0;color:var(--tenue)}
 .fecha{color:var(--tenue);font-size:15px}
 .resumen{background:var(--superficie);border:1px solid var(--borde);border-radius:6px;padding:16px 20px}
-footer.sitio{margin-top:72px;border-top:1px solid var(--borde);padding:28px 0 44px;font:14px/1.6 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--tenue)}
+footer.sitio{margin-top:72px;background:url(img/cenefa.webp) 0 0/84px 14px repeat-x;padding:42px 0 44px;font:14px/1.6 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--tenue)}
 footer.sitio .envoltura{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding:10px 0}
 .oculto{display:none!important}
