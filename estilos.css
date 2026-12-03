@@ -83,4 +83,12 @@ footer.sitio{margin-top:72px;border-top:1px solid var(--borde);padding:28px 0 44
 footer.sitio .envoltura{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding:10px 0}
 .oculto{display:none!important}
+.episodios{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:8px}
+.episodio{background:var(--superficie);border:1px solid var(--borde);border-radius:18px;padding:20px 20px 18px;display:flex;flex-direction:column}
+.episodio h3{font-size:22px;margin:0 0 8px}
+.episodio p{margin:0 0 16px;color:var(--tenue);font-size:16px;line-height:1.55;flex:1}
+.episodio .acciones{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.episodio .video{margin-top:14px}
+.episodio .video blockquote{margin:0!important;min-width:0!important;width:100%!important}
+.aviso-ig{font:14px/1.5 -apple-system,Arial,sans-serif;color:var(--tenue);margin:0 0 22px}
 .vacio{background:var(--superficie);border:1px solid var(--borde);border-radius:18px;padding:22px;margin-top:8px}
