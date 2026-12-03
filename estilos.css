@@ -32,6 +32,7 @@ h3{font-size:20px;margin:0 0 4px}
 .botones{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .boton{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 15px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;text-decoration:none;border:1px solid var(--borde);color:var(--tinta);background:var(--superficie)}
 .boton.principal{background:var(--hoja);color:var(--sobre-hoja);border-color:var(--hoja)}
+.sello{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid currentColor;font:600 15px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:.01em}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
 @media (max-width:640px){.rejilla{grid-template-columns:1fr 1fr;gap:12px}.tarjeta h2{font-size:16px}.tarjeta div{padding:10px 12px 14px}}
 .tarjeta{display:block;text-decoration:none;color:var(--tinta);background:var(--superficie);border:1px solid var(--borde);border-radius:18px;overflow:hidden}
