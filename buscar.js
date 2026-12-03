@@ -41,6 +41,7 @@ function marcar(i){
   inp.setAttribute('aria-activedescendant','sug-'+sel);it[sel].scrollIntoView({block:'nearest'});
 }
 btn.addEventListener('click',function(){cap.hidden?abrir():cerrar();});
+document.querySelectorAll('[data-abre-buscador]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();abrir();});});
 inp.addEventListener('input',function(){cargar().then(pintar);});
 inp.addEventListener('keydown',function(e){
   if(e.key==='ArrowDown'){e.preventDefault();marcar(sel+1);}

@@ -113,6 +113,21 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .tarjeta.proxima img{opacity:.92}
 .pronto{display:inline-block;margin-top:8px;font:italic 400 16px/1 Alegreya,Georgia,serif;color:var(--acento)}
 .mas-wrap{text-align:center;margin:28px 0 0}
+.portada-inicio{position:relative}
+.chiles-tit{position:absolute;width:74px;left:calc(50% + 300px);top:58px;transform:rotate(-14deg)}
+@media (max-width:900px){.chiles-tit{display:none}}
+.busca-portada{display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(520px,100%);min-height:60px;margin:6px auto 40px;padding:0 9px 0 22px;background:#fbf7ec;color:#5d655c;border:1.5px solid #14211b;border-radius:6px;box-shadow:4px 4px 0 #14211b;text-decoration:none;font:italic 400 21px/1.2 Alegreya,Georgia,serif;transition:transform .15s ease,box-shadow .15s ease}
+.busca-portada:hover,.busca-portada:focus-visible{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #14211b;color:#14211b}
+.busca-portada svg{width:42px;height:42px;padding:10px;flex:none;background:#243e32;color:#f1eadc;border-radius:4px}
+.marco{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.portada-inicio .triptico:hover .marco:nth-child(1){transform:rotate(-2.5deg) translateY(-6px)}
+.portada-inicio .triptico:hover .marco:nth-child(2){transform:translateY(-10px)}
+.portada-inicio .triptico:hover .marco:nth-child(3){transform:rotate(2.5deg) translateY(-6px)}
+@media (prefers-reduced-motion:reduce){.marco,.busca-portada{transition:none}}
+section.galeria{margin-top:80px}
+section.dividido .botones{margin-top:4px}
+section.dividido .boton.secundario{background:transparent;color:var(--sobre-hoja);border-color:rgba(241,234,220,.55)}
+.app{margin-top:88px}
 .lupa{display:inline-grid;place-items:center;width:44px;height:44px;margin-left:4px;border:0;border-radius:6px;background:none;color:var(--tinta);cursor:pointer;opacity:.8}
 .lupa:hover,.lupa[aria-expanded=true]{opacity:1;color:var(--acento)}
 .buscador{position:fixed;inset:0;z-index:40;display:flex;justify-content:center;align-items:flex-start;padding:96px 16px 0;background:rgba(20,33,27,.35);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
