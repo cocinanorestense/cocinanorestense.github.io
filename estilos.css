@@ -32,11 +32,11 @@ h3{font-size:20px;margin:0 0 4px}
 .boton{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 15px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;text-decoration:none;border:1px solid var(--borde);color:var(--tinta);background:var(--superficie)}
 .boton.principal{background:var(--hoja);color:var(--sobre-hoja);border-color:var(--hoja)}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
-@media (max-width:640px){.rejilla{grid-template-columns:1fr 1fr;gap:12px}.tarjeta h3{font-size:16px}.tarjeta div{padding:10px 12px 14px}}
+@media (max-width:640px){.rejilla{grid-template-columns:1fr 1fr;gap:12px}.tarjeta h2{font-size:16px}.tarjeta div{padding:10px 12px 14px}}
 .tarjeta{display:block;text-decoration:none;color:var(--tinta);background:var(--superficie);border:1px solid var(--borde);border-radius:18px;overflow:hidden}
 .tarjeta img{aspect-ratio:4/3;object-fit:cover;width:100%;height:auto;background:#f7f1e3}
 .tarjeta div{padding:12px 14px 16px}
-.tarjeta h3{font-size:18px}
+.tarjeta h2{font-size:18px;margin:0 0 4px}
 .tarjeta p{margin:0;color:var(--tenue);font:14px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif}
 .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 @media (max-width:760px){.tres{grid-template-columns:1fr}}
