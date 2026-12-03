@@ -120,9 +120,10 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .mesa::-webkit-scrollbar{display:none}
 .mesa.arrastrando{cursor:grabbing;user-select:none}
 .mesa:focus-visible{outline:3px solid var(--acento);outline-offset:-3px}
-.lienzo{position:relative}
-.obj{position:absolute;display:block;text-decoration:none;color:#14211b;transform:rotate(var(--r));transition:transform .25s ease,opacity .25s ease}
-.obj:hover,.obj:focus-visible{transform:rotate(0deg) scale(1.07);z-index:3;outline:none}
+.lienzo{position:relative;overflow:hidden;overflow:clip}
+.obj{position:absolute;display:block;text-decoration:none;color:#14211b;transform:rotate(var(--r));transition:left .9s cubic-bezier(.2,.8,.2,1),top .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),opacity .7s ease}
+.obj.vuela{transform:translate(var(--vx),var(--vy)) rotate(var(--vr)) scale(.7);opacity:0;pointer-events:none}
+.obj:hover,.obj:focus-visible{transform:rotate(0deg) scale(1.07);z-index:3;outline:none;transition-duration:.25s;transition-delay:0s!important}
 .obj span{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:10px;white-space:nowrap;font:italic 400 16px/1.2 Alegreya,Georgia,serif;background:#fbf7ec;color:#14211b;padding:4px 10px;border-radius:3px;box-shadow:0 2px 8px rgba(0,0,0,.14);opacity:0;pointer-events:none;transition:opacity .2s}
 .obj:hover span,.obj:focus-visible span,.obj.brilla span{opacity:1}
 .marco-foto{padding:9px;background:linear-gradient(135deg,#7a5634,#3d2a18 55%,#6b4a2b);box-shadow:0 10px 20px rgba(0,0,0,.25)}
