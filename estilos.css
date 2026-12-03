@@ -25,6 +25,7 @@ h3{font-size:20px;margin:0 0 4px}
 .entrada{color:var(--tenue);font-size:20px;margin:0 0 24px}
 .heroe{padding:56px 0 24px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
 .heroe img{width:100%;height:auto;max-width:440px;justify-self:center}
+@media (prefers-color-scheme:dark){.heroe img{filter:drop-shadow(0 0 1px rgba(241,234,220,.7)) drop-shadow(0 0 10px rgba(241,234,220,.12))}}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:760px){.heroe img{max-width:260px;order:-1;margin:0 auto}}
 @media (max-width:760px){.heroe{grid-template-columns:1fr;padding-top:32px}}
