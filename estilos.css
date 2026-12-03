@@ -113,6 +113,45 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .tarjeta.proxima img{opacity:.92}
 .pronto{display:inline-block;margin-top:8px;font:italic 400 16px/1 Alegreya,Georgia,serif;color:var(--acento)}
 .mas-wrap{text-align:center;margin:28px 0 0}
+:root{--barro:#8a3b26}
+@media (prefers-color-scheme:dark){:root{--barro:#6b2e1f}}
+.sello-giro{position:fixed;right:18px;bottom:18px;width:108px;height:108px;border-radius:50%;background:var(--hoja);color:var(--sobre-hoja);z-index:30;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);text-decoration:none}
+.sello-giro svg{position:absolute;inset:0;width:100%;height:100%}
+.sello-giro text{font:600 10.5px -apple-system,"Helvetica Neue",Arial,sans-serif;fill:currentColor}
+.sello-giro .giro{transform-origin:60px 60px;animation:giro 20s linear infinite}
+.sello-giro img{width:40px;height:40px;border-radius:9px;position:relative}
+.sello-giro:hover{background:var(--acento)}
+@keyframes giro{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.sello-giro .giro,.narrativa svg{animation:none}}
+@media (max-width:640px){.sello-giro{width:84px;height:84px;right:12px;bottom:12px}.sello-giro img{width:30px;height:30px;border-radius:7px}}
+.bienvenida{position:relative}
+.boleto{position:absolute;right:4%;top:-34px;transform:rotate(7deg);background:#f7f0de;color:#14211b;border:1px dashed #b8ab8c;padding:10px 16px 12px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.12);font:600 11px/1.4 -apple-system,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;width:150px}
+.boleto strong{display:block;font:700 26px/1.1 Alegreya,Georgia,serif;letter-spacing:0;color:#a04a30;margin:2px 0}
+.chiles{position:absolute;right:calc(4% + 150px);top:-26px;width:90px;transform:rotate(-12deg)}
+.ficha-mano{display:inline-flex;flex-direction:column;margin:30px 0 0 6px;padding:14px 20px 16px;background:#fbf7ec;color:#14211b;transform:rotate(-2.5deg);box-shadow:0 3px 10px rgba(0,0,0,.12);background-image:repeating-linear-gradient(#fbf7ec 0 23px,#d9cfb8 23px 24px);font:italic 400 17px/24px Alegreya,Georgia,serif;min-width:220px}
+.ficha-mano em{font-weight:700;color:#a04a30}
+@media (max-width:900px){.boleto,.chiles{display:none}}
+@media (max-width:760px){.ficha-mano{display:none}}
+section.galeria{background:var(--superficie);box-shadow:0 0 0 100vmax var(--superficie);clip-path:inset(0 -100vmax);padding:8px 0 40px;margin-top:64px}
+.galeria .cenefa{margin-top:0}
+section.dividido{background:var(--hoja);color:var(--sobre-hoja);box-shadow:0 0 0 100vmax var(--hoja);clip-path:inset(0 -100vmax);margin:0;padding:72px 0;border-radius:0}
+section.dividido p,section.dividido .datos span{color:var(--sobre-hoja);opacity:.85}
+.dividido .kicker,.narrativa .kicker{color:var(--sobre-hoja);opacity:.8}
+.dividido .datos em{color:var(--sobre-hoja)}
+.dividido .boton.principal,.boton.claro{background:var(--sobre-hoja);color:var(--hoja);border-color:var(--sobre-hoja)}
+@media (max-width:760px){section.dividido{padding:44px 0}}
+.narrativa{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;background:var(--barro);color:var(--sobre-hoja);box-shadow:0 0 0 100vmax var(--barro);clip-path:inset(0 -100vmax);padding:72px 0}
+.narrativa h2{margin:0 0 14px;font-weight:400;font-size:clamp(30px,4vw,44px)}
+.narrativa p{opacity:.9;font-size:18px;margin:0 0 24px}
+.narrativa .boton.claro{color:var(--barro)}
+.circulo{position:relative;display:block;width:min(100%,420px);aspect-ratio:1;justify-self:center}
+.circulo svg{position:absolute;inset:0;width:100%;height:100%;animation:giro 40s linear infinite}
+.circulo text{font:600 13px -apple-system,"Helvetica Neue",Arial,sans-serif;fill:var(--sobre-hoja);letter-spacing:.06em}
+.circulo img{position:absolute;width:46%;left:27%;top:14%;height:auto;aspect-ratio:9/13;object-fit:cover;border:6px solid #f7f0de;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.circulo .atras{transform:rotate(-9deg) translate(-14%,2%)}
+.circulo .frente{transform:rotate(6deg) translate(8%,4%)}
+@media (max-width:760px){.narrativa{grid-template-columns:1fr;gap:28px;padding:48px 0;text-align:center}}
+.app{margin-top:72px}
 header.sitio .barra{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
 .barra nav.principal{margin-left:0;max-width:none;overflow:visible}
 .barra nav.izq{justify-content:flex-start}
