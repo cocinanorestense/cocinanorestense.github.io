@@ -3,84 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cocina Norestense · Soporte</title>
-<meta name="description" content="Soporte de la app Cocina Norestense para iPhone: recetas e historias de Nuevo León, Coahuila y Texas.">
-<style>
-  :root {
-    --fondo: #f1eadc; --superficie: #eae2d0; --borde: #d8ceb8;
-    --tinta: #14211b; --tenue: #5d655c; --acento: #a04a30; --hoja: #243e32;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --fondo: #14211b; --superficie: #1d2e26; --borde: #2f4439; --tinta: #f1eadc; --tenue: #b4b9ac; --acento: #e08a68; --hoja: #9cc0ad; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--fondo); color: var(--tinta); font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 72px; }
-  .marca { font: 600 12px/1 -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--acento); }
-  h1 { font-size: clamp(32px, 7vw, 44px); line-height: 1.1; margin: 14px 0 12px; font-weight: 700; text-wrap: balance; }
-  .entrada { color: var(--tenue); margin: 0 0 32px; }
-  h2 { font-size: 22px; margin: 40px 0 10px; }
-  p { margin: 0 0 14px; }
-  a { color: var(--acento); }
-  .correo { display: block; background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; padding: 18px 20px; margin: 8px 0 8px; }
-  .correo a { font: 600 18px/1.3 -apple-system, "Helvetica Neue", Arial, sans-serif; overflow-wrap: anywhere; }
-  .correo small { display: block; color: var(--tenue); font-size: 14px; margin-top: 6px; }
-  details { border-top: 1px solid var(--borde); padding: 14px 0; }
-  details:last-of-type { border-bottom: 1px solid var(--borde); }
-  summary { cursor: pointer; font-weight: 700; }
-  details p { margin: 10px 0 0; color: var(--tenue); }
-  footer { margin-top: 48px; font: 14px/1.5 -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--tenue); }
-  footer a { margin-right: 16px; }
-</style>
+<title>Cocina Norestense · Comida y cultura del Noreste</title>
+<meta name="description" content="Proyecto documental sobre la comida y la cultura de Nuevo León, Coahuila, Tamaulipas y la frontera con Texas: episodios, recetas e historias.">
+<link rel="canonical" href="https://cocinanorestense.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cocina Norestense">
+<meta property="og:title" content="Cocina Norestense · Comida y cultura del Noreste">
+<meta property="og:description" content="Proyecto documental sobre la comida y la cultura de Nuevo León, Coahuila, Tamaulipas y la frontera con Texas: episodios, recetas e historias.">
+<meta property="og:url" content="https://cocinanorestense.com/">
+<meta property="og:image" content="https://cocinanorestense.com/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<main>
-  <div class="marca">Cocina Norestense</div>
-  <h1>Soporte de la app</h1>
-  <p class="entrada">Recetas e historias de Nuevo León, Coahuila y Texas, para iPhone.</p>
+<header class="sitio"><div class="envoltura">
+  <a class="marca-link" href="index.html"><img src="img/icono.png" alt=""><span>Cocina Norestense</span></a>
+  <nav class="principal" aria-label="Principal"><a href="recetas/index.html">Recetas</a><a href="index.html#episodios">Episodios</a><a href="index.html#app">La app</a><a href="soporte.html">Soporte</a></nav>
+</div></header>
+<main class="envoltura">
+<section class="heroe">
+<div>
+<p class="kicker">Nuevo León · Coahuila · Tamaulipas · Texas</p>
+<h1>La cocina del Noreste, contada por su gente</h1>
+<p class="entrada">Cocina Norestense es un proyecto documental sobre la comida y la cultura del Noreste de México y la frontera con Texas: personas, oficios, mercados y platillos, con su historia y su receta.</p>
+<div class="botones"><a class="boton principal" href="recetas/index.html">Ver recetas</a><a class="boton" href="https://www.instagram.com/cocina.norestense">Ver episodios en Instagram</a></div>
+</div>
+<img src="img/logo.png" alt="Mapa del Noreste: Coahuila, Nuevo León y Tamaulipas">
+</section>
+<h2>Qué hacemos</h2>
+<div class="tres">
+<div class="bloque"><h3>Episodios</h3><p>Crónicas en video para Instagram: quién cocina, dónde y por qué ese platillo sigue en la mesa.</p></div>
+<div class="bloque"><h3>Un acervo de recetas</h3><p>Recetas de tradición y de recetarios antiguos de la región, cada una con su historia y su ilustración propia.</p></div>
+<div class="bloque"><h3>La app</h3><p>Todo el acervo en el iPhone: mapa, búsqueda por ingrediente, lista de compras y Modo Cocina paso a paso.</p></div>
+</div>
+<h2>Recetas destacadas</h2>
+<div class="rejilla"><a class="tarjeta" href="recetas/ai-el-nacimient-torta-de-maiz-y-trigo-con-elote-tierno.html" data-estado="Coahuila" data-texto="torta de maíz y trigo con elote tierno el nacimiento, coahuila"><img src="img/ai-el-nacimient-torta-de-maiz-y-trigo-con-elote-tierno.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Torta de maíz y trigo con elote tierno</h3><p>El Nacimiento, Coahuila</p></div></a><a class="tarjeta" href="recetas/ai-tamaulipas-budin-de-pan-con-fruta-y-nuez.html" data-estado="Tamaulipas" data-texto="budín de pan con fruta y nuez tamaulipas"><img src="img/ai-tamaulipas-budin-de-pan-con-fruta-y-nuez.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Budín de pan con fruta y nuez</h3><p>Tamaulipas</p></div></a><a class="tarjeta" href="recetas/ai-tamaulipas-cabrito-al-horno-con-ajo-y-vinagre.html" data-estado="Tamaulipas" data-texto="cabrito al horno con ajo y vinagre tamaulipas"><img src="img/ai-tamaulipas-cabrito-al-horno-con-ajo-y-vinagre.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Cabrito al horno con ajo y vinagre</h3><p>Tamaulipas</p></div></a><a class="tarjeta" href="recetas/ai-tampico-carne-asada-a-la-tampiquena.html" data-estado="Tamaulipas" data-texto="carne asada a la tampiqueña tampico, tamaulipas"><img src="img/ai-tampico-carne-asada-a-la-tampiquena.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Carne asada a la tampiqueña</h3><p>Tampico, Tamaulipas</p></div></a><a class="tarjeta" href="recetas/ai-snook-asado-con-sopa-de-cebolla.html" data-estado="Texas" data-texto="asado con sopa de cebolla (roast supreme) snook, texas"><img src="img/ai-snook-asado-con-sopa-de-cebolla.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Asado con sopa de cebolla (Roast Supreme)</h3><p>Snook, Texas</p></div></a><a class="tarjeta" href="recetas/ai-commerce-bistec-ahogado-en-su-salsa.html" data-estado="Texas" data-texto="bistec ahogado en su salsa (smothered steak) commerce, texas"><img src="img/ai-commerce-bistec-ahogado-en-su-salsa.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Bistec ahogado en su salsa (Smothered Steak)</h3><p>Commerce, Texas</p></div></a><a class="tarjeta" href="recetas/fr-tx-bistec-suizo.html" data-estado="Texas" data-texto="bistec suizo (swiss steak) fredericksburg, texas"><img src="img/fr-tx-bistec-suizo.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Bistec suizo (Swiss Steak)</h3><p>Fredericksburg, Texas</p></div></a><a class="tarjeta" href="recetas/ai-san-andres-t-albondiguitas-de-carnero-rebozadas.html" data-estado="Otros lugares" data-texto="albondiguitas de carnero rebozadas san andrés tuxtla, veracruz"><img src="img/ai-san-andres-t-albondiguitas-de-carnero-rebozadas.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Albondiguitas de carnero rebozadas</h3><p>San Andrés Tuxtla, Veracruz</p></div></a></div>
+<p style="margin-top:18px"><a href="recetas/index.html">Ver las 173 recetas e historias de muestra →</a></p>
 
-  <h2>Escríbenos</h2>
-  <div class="correo">
-    <a href="mailto:soporte.cocina.norestense@gmail.com">soporte.cocina.norestense@gmail.com</a>
-    <small>Cuéntanos qué pasó, en qué pantalla y qué modelo de iPhone usas. Respondemos por este mismo correo.</small>
-  </div>
+<h2 id="episodios">De los episodios a la mesa</h2><p>Platillos que contamos en video y que ya tienen su ficha completa.</p><div class="rejilla"><a class="tarjeta" href="recetas/cn-nl-arrachera-monterrey.html" data-estado="Nuevo León" data-texto="arrachera y flecha al carbón de mezquite monterrey, nuevo león"><img src="img/cn-nl-arrachera-monterrey.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Arrachera y flecha al carbón de mezquite</h3><p>Monterrey, Nuevo León</p></div></a><a class="tarjeta" href="recetas/cn-nl-semitas-bustamante.html" data-estado="Nuevo León" data-texto="semitas de bustamante bustamante, nuevo león"><img src="img/cn-nl-semitas-bustamante.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Semitas de Bustamante</h3><p>Bustamante, Nuevo León</p></div></a><a class="tarjeta" href="recetas/cn-nl-glorias-linares.html" data-estado="Nuevo León" data-texto="glorias de linares linares, nuevo león"><img src="img/cn-nl-glorias-linares.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Glorias de Linares</h3><p>Linares, Nuevo León</p></div></a><a class="tarjeta" href="recetas/cn-co-borrego-ataud.html" data-estado="Coahuila" data-texto="borrego al ataúd múzquiz, coahuila"><img src="img/cn-co-borrego-ataud.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Borrego al ataúd</h3><p>Múzquiz, Coahuila</p></div></a><a class="tarjeta" href="recetas/cn-co-cortadillo-res.html" data-estado="Coahuila" data-texto="cortadillo norteño múzquiz, coahuila"><img src="img/cn-co-cortadillo-res.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Cortadillo norteño</h3><p>Múzquiz, Coahuila</p></div></a></div><p style="margin-top:18px"><a href="https://www.instagram.com/cocina.norestense">Todos los episodios en Instagram →</a></p>
+<section class="app" id="app">
+<p class="kicker" style="color:var(--sobre-hoja);opacity:.8">Próximamente para iPhone</p>
+<h2>La app de Cocina Norestense</h2>
+<p>Más de 2,300 recetas e historias del Noreste y la frontera, con ilustraciones propias, un mapa para recorrerlas por región, búsqueda por ingrediente, lista de compras y un Modo Cocina que te guía paso a paso. Funciona sin conexión y no te pide cuenta.</p>
+<p>Una muestra es gratuita. El acervo completo se desbloquea con un solo pago, sin suscripción.</p>
+<p>¿Quieres saber cuándo sale? Escríbenos a <a href="mailto:hola@cocinanorestense.com">hola@cocinanorestense.com</a>.</p>
+</section>
+<h2>Contacto</h2>
+<p>Para historias, colaboraciones o correcciones, escríbenos a <a href="mailto:hola@cocinanorestense.com">hola@cocinanorestense.com</a> o búscanos en <a href="https://www.instagram.com/cocina.norestense">@cocina.norestense</a>.</p>
 
-  <h2>Preguntas frecuentes</h2>
-
-  <details>
-    <summary>¿Qué incluye la compra?</summary>
-    <p>Un solo pago desbloquea todos los recetarios y las crónicas. No es suscripción y no se renueva. Cada región tiene además una muestra gratuita.</p>
-  </details>
-  <details>
-    <summary>Ya compré y no veo todo desbloqueado</summary>
-    <p>Abre cualquier receta bloqueada y toca «Restaurar compras». Debes tener la misma cuenta de Apple con la que compraste. Si sigue igual, escríbenos.</p>
-  </details>
-  <details>
-    <summary>¿Cómo pido un reembolso?</summary>
-    <p>Los cobros y reembolsos los gestiona Apple. Solicítalo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> con tu cuenta de Apple.</p>
-  </details>
-  <details>
-    <summary>¿Funciona sin internet?</summary>
-    <p>Sí. Las recetas, las historias, tus notas y tu lista de compras están en el iPhone. Solo el mapa necesita conexión para dibujar el fondo.</p>
-  </details>
-  <details>
-    <summary>¿Las recetas están probadas?</summary>
-    <p>No. Son recetas históricas y de tradición: conservan los ingredientes y cantidades de su registro, y los pasos están redactados por la edición. Donde la fuente no da cantidades, la app lo indica. Algunas conservas y curados antiguos pueden no cumplir las normas actuales de inocuidad.</p>
-  </details>
-  <details>
-    <summary>Encontré un error en una receta</summary>
-    <p>Escríbenos con el nombre de la receta y lo que viste. Lo revisamos contra la fuente y lo corregimos en la siguiente versión.</p>
-  </details>
-  <details>
-    <summary>Cambié de iPhone, ¿se pasan mis notas?</summary>
-    <p>Tus notas, guardados y lista de compras viven en el iPhone. Se conservan si pasas tus datos con la transferencia o el respaldo de Apple. La compra se recupera con «Restaurar compras».</p>
-  </details>
-
-  <footer>
-    <a href="privacidad.html">Aviso de privacidad</a>
-    <a href="https://www.instagram.com/cocina.norestense">Instagram</a>
-    <div style="margin-top:10px">© 2026 Cocina Norestense</div>
-  </footer>
 </main>
+<footer class="sitio"><div class="envoltura">
+  <div>Cocina Norestense · Monterrey, Nuevo León, México<br><a href="mailto:hola@cocinanorestense.com">hola@cocinanorestense.com</a></div>
+  <div><a href="https://www.instagram.com/cocina.norestense">Instagram</a><a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a><br>© 2026 Cocina Norestense</div>
+</div></footer>
 </body>
 </html>
