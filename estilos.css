@@ -24,7 +24,8 @@ h3{font-size:20px;margin:0 0 4px}
 .kicker{font:600 12px/1.2 -apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acento);margin:0 0 10px}
 .entrada{color:var(--tenue);font-size:20px;margin:0 0 24px}
 .heroe{padding:56px 0 24px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
-.heroe img{width:100%;max-width:440px;justify-self:center}
+.heroe img{width:100%;height:auto;max-width:440px;justify-self:center}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:760px){.heroe img{max-width:260px;order:-1;margin:0 auto}}
 @media (max-width:760px){.heroe{grid-template-columns:1fr;padding-top:32px}}
 .botones{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
