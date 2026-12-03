@@ -57,7 +57,7 @@ h3{font-size:20px;margin:0 0 4px}
 .filtros button{font:600 14px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--borde);background:var(--superficie);color:var(--tinta);cursor:pointer}
 .filtros button[aria-pressed=true]{background:var(--hoja);color:var(--sobre-hoja);border-color:var(--hoja)}
 .buscar{width:100%;max-width:420px;padding:12px 16px;border-radius:999px;border:1px solid var(--borde);background:var(--fondo);color:var(--tinta);font:16px -apple-system,"Helvetica Neue",Arial,sans-serif}
-article{padding-top:40px}
+main > article{padding-top:40px}
 .saltar{display:inline-flex;align-items:center;min-height:44px;font:600 15px -apple-system,Arial,sans-serif}
 article .portada{border-radius:20px;border:1px solid var(--borde);margin:22px 0 28px;width:100%;max-width:560px;height:auto;background:#f7f1e3}
 article .lugar{color:var(--tenue);font:15px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;margin:0 0 6px}
