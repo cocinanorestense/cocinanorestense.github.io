@@ -137,6 +137,19 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .indice-alacena li{margin:0 0 6px;break-inside:avoid}
 .indice-alacena small{color:var(--tenue)}
 @media (prefers-reduced-motion:reduce){.obj{transition:none}.obj.brilla{animation:none;outline:3px solid var(--acento)}}
+body:has(.mesa){overflow:hidden}
+body:has(.mesa) header.sitio{position:fixed;top:0;left:0;right:0;z-index:20;background:color-mix(in srgb,var(--fondo) 80%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:0}
+body:has(.mesa) footer.sitio{display:none}
+body:has(.mesa) .sello-giro{bottom:auto;top:92px}
+.mesa{position:fixed;inset:0;height:auto;width:auto;margin:0;border:0;z-index:1}
+.alacena-intro{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;padding:10px 20px 6px;max-width:calc(100% - 32px);background:color-mix(in srgb,var(--fondo) 86%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--borde);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.alacena-intro .kicker,.alacena-intro .entrada{display:none}
+.alacena-intro h1{font-size:24px;margin:0;line-height:1.1}
+.alacena-intro .pestanas{margin:0;gap:0 16px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
+.alacena-intro .pestanas button{font-size:19px;min-height:44px;padding:6px 2px;white-space:nowrap}
+.mesa-ayuda{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:15;margin:0;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,#14211b 78%,transparent);color:#f1eadc;pointer-events:none;white-space:nowrap}
+.indice-alacena{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:640px){body:has(.mesa) .sello-giro{top:104px}.mesa-ayuda{top:96px;font-size:12px}.alacena-intro{bottom:12px;padding:8px 14px 4px}.alacena-intro h1{font-size:20px}}
 :root{--barro:#8a3b26}
 @media (prefers-color-scheme:dark){:root{--barro:#6b2e1f}}
 .sello-giro{position:fixed;right:18px;bottom:18px;width:108px;height:108px;border-radius:50%;background:var(--hoja);color:var(--sobre-hoja);z-index:30;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);text-decoration:none}
