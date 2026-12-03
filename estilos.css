@@ -124,7 +124,7 @@ body:has(.portada-inicio) .pie-tri{margin-top:1.2vh;font-size:16px}
 body:has(.portada-inicio) .chiles-tit{top:calc(2vh - 18px);left:calc(50% + 165px);width:56px}
 body:has(.portada-inicio) footer.sitio{margin-top:0;padding:24px 0 8px}
 body:has(.portada-inicio) .sello-giro{bottom:84px}
-@media (max-width:640px){body:has(.portada-inicio) .sello-giro{bottom:120px}}
+@media (max-width:640px){body:has(.portada-inicio) .sello-giro{display:none}}
 body:has(.portada-inicio) footer.sitio br{display:none}
 body:has(.portada-inicio) footer.sitio a{padding:4px 0}
 body:has(.portada-inicio) footer.sitio a[href^="mailto"]{margin-left:12px}
