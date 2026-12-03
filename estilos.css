@@ -42,6 +42,13 @@ h3{font-size:20px;margin:0 0 4px}
 .bloque{background:var(--superficie);border:1px solid var(--borde);border-radius:18px;padding:22px}
 .bloque h3{margin-bottom:8px}
 .bloque p{margin:0;color:var(--tenue);font-size:16px}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--borde);border-bottom:1px solid var(--borde);margin:24px 0 0}
+.cifras div{padding:22px 18px 20px 0}
+.cifras div+div{border-left:1px solid var(--borde);padding-left:22px}
+.cifras strong{display:block;font:600 clamp(30px,4.6vw,44px)/1 Fraunces,Georgia,serif;color:var(--acento);margin-bottom:6px}
+.cifras span{font:15px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--tenue)}
+@media (max-width:640px){.cifras{grid-template-columns:1fr}.cifras div+div{border-left:0;border-top:1px solid var(--borde);padding-left:0}}
+.manifiesto{font-size:clamp(20px,2.6vw,24px);line-height:1.5;max-width:34em;margin:28px 0 0}
 .app{background:var(--hoja);color:var(--sobre-hoja);border-radius:24px;padding:36px;margin-top:56px}
 .app h2{margin-top:0}
 .app p{opacity:.9}
@@ -76,3 +83,4 @@ footer.sitio{margin-top:72px;border-top:1px solid var(--borde);padding:28px 0 44
 footer.sitio .envoltura{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding:10px 0}
 .oculto{display:none!important}
+.vacio{background:var(--superficie);border:1px solid var(--borde);border-radius:18px;padding:22px;margin-top:8px}

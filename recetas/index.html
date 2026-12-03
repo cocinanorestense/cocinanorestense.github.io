@@ -30,7 +30,7 @@
 <p class="entrada">173 piezas de Nuevo León, Coahuila, Tamaulipas y la frontera con Texas, cada una con su ilustración y su historia. El acervo completo, de más de 2,300 piezas, está en la app.</p>
 <input class="buscar" type="search" placeholder="Busca un platillo o un lugar" aria-label="Buscar">
 <div class="filtros" role="group" aria-label="Filtrar por región"><button type="button" aria-pressed="true" data-f="">Todas</button><button type="button" aria-pressed="false" data-f="Nuevo León">Nuevo León</button><button type="button" aria-pressed="false" data-f="Coahuila">Coahuila</button><button type="button" aria-pressed="false" data-f="Tamaulipas">Tamaulipas</button><button type="button" aria-pressed="false" data-f="Texas">Texas</button><button type="button" aria-pressed="false" data-f="Otros lugares">Otros lugares</button></div>
-<div class="rejilla">
+<p class="conteo nota" aria-live="polite"></p><div class="rejilla">
 <a class="tarjeta" href="../recetas/cn-nl-arrachera-monterrey.html" data-estado="Nuevo León" data-texto="arrachera y flecha al carbón de mezquite monterrey, nuevo león"><img src="../img/cn-nl-arrachera-monterrey.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Arrachera y flecha al carbón de mezquite</h3><p>Monterrey, Nuevo León</p></div></a>
 <a class="tarjeta" href="../recetas/rc-nl-asado-de-puerco-verde.html" data-estado="Nuevo León" data-texto="asado de puerco verde rayones, nuevo león"><img src="../img/rc-nl-asado-de-puerco-verde.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Asado de puerco verde</h3><p>Rayones, Nuevo León</p></div></a>
 <a class="tarjeta" href="../recetas/ac-nl-atole-de-pinole.html" data-estado="Nuevo León" data-texto="atole de pinole sabinas hidalgo, nuevo león"><img src="../img/ac-nl-atole-de-pinole.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Atole de pinole</h3><p>Sabinas Hidalgo, Nuevo León</p></div></a>
@@ -204,11 +204,11 @@
 <a class="tarjeta" href="../recetas/ai-toluca-torta-huasteca-de-tortilla-en-chile-rojo.html" data-estado="Otros lugares" data-texto="torta huasteca de tortilla en chile rojo toluca, estado de méxico"><img src="../img/ai-toluca-torta-huasteca-de-tortilla-en-chile-rojo.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Torta huasteca de tortilla en chile rojo</h3><p>Toluca, Estado de México</p></div></a>
 <a class="tarjeta" href="../recetas/ai-mexico-tortilla-de-huevo-con-pescado-seco.html" data-estado="Otros lugares" data-texto="tortilla de huevo con pescado seco méxico"><img src="../img/ai-mexico-tortilla-de-huevo-con-pescado-seco.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Tortilla de huevo con pescado seco</h3><p>México</p></div></a>
 <a class="tarjeta" href="../recetas/ai-mexico-tostaditas-con-betun-y-grajea.html" data-estado="Otros lugares" data-texto="tostaditas con betún y grajea méxico"><img src="../img/ai-mexico-tostaditas-con-betun-y-grajea.jpg" alt="" loading="lazy" width="600" height="600"><div><h3>Tostaditas con betún y grajea</h3><p>México</p></div></a>
-</div>
+</div><div class="vacio oculto"><p>No encontramos esa receta en la muestra. Prueba con otra palabra o con «Todas». El acervo completo está en la app.</p></div>
 <script>
 (function(){var q=document.querySelector('.buscar'),bs=document.querySelectorAll('.filtros button'),ts=document.querySelectorAll('.tarjeta'),f='';
-function ap(){var t=(q.value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');ts.forEach(function(c){var x=c.dataset.texto.normalize('NFD').replace(/[\u0300-\u036f]/g,'');var ok=(!f||c.dataset.estado===f)&&(!t||x.indexOf(t)>-1);c.classList.toggle('oculto',!ok);});}
-bs.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;bs.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});ap();});});q.addEventListener('input',ap);})();
+function ap(){var n=0,t=(q.value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');ts.forEach(function(c){var x=c.dataset.texto.normalize('NFD').replace(/[\u0300-\u036f]/g,'');var ok=(!f||c.dataset.estado===f)&&(!t||x.indexOf(t)>-1);c.classList.toggle('oculto',!ok);if(ok)n++;});document.querySelector('.conteo').textContent=n+(n===1?' pieza':' piezas');document.querySelector('.vacio').classList.toggle('oculto',n>0);}
+ap();bs.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;bs.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});ap();});});q.addEventListener('input',ap);})();
 </script>
 </main>
 <footer class="sitio"><div class="envoltura">
