@@ -113,6 +113,24 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .tarjeta.proxima img{opacity:.92}
 .pronto{display:inline-block;margin-top:8px;font:italic 400 16px/1 Alegreya,Georgia,serif;color:var(--acento)}
 .mas-wrap{text-align:center;margin:28px 0 0}
+body:has(.portada-inicio){min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+body:has(.portada-inicio) main{flex:1;display:flex;flex-direction:column;justify-content:center}
+body:has(.portada-inicio) .portada-inicio{padding:2vh 0 1.5vh}
+body:has(.portada-inicio) .portada-inicio .kicker{margin-bottom:.6vh}
+body:has(.portada-inicio) .portada-inicio h1{font-size:clamp(30px,min(5.2vw,6.4vh),60px);max-width:none;margin-bottom:.8vh}
+body:has(.portada-inicio) .portada-inicio .direccion{margin-bottom:2.2vh}
+body:has(.portada-inicio) .busca-portada{margin:0 auto 2.8vh;min-height:min(58px,7.5vh)}
+body:has(.portada-inicio) .pie-tri{margin-top:1.2vh;font-size:16px}
+body:has(.portada-inicio) .chiles-tit{top:1vh}
+body:has(.portada-inicio) footer.sitio{margin-top:0;padding:24px 0 8px}
+body:has(.portada-inicio) footer.sitio br{display:none}
+body:has(.portada-inicio) footer.sitio a{padding:4px 0}
+body:has(.portada-inicio) footer.sitio a[href^="mailto"]{margin-left:12px}
+body:has(.portada-inicio) footer.sitio .envoltura{align-items:center;row-gap:0}
+@media (min-width:700px){
+body:has(.portada-inicio) .portada-inicio .triptico{grid-template-columns:auto auto auto;justify-content:center;max-width:none}
+body:has(.portada-inicio) .portada-inicio .marco img{width:auto;height:max(150px,calc(100vh - 400px));height:max(150px,calc(100dvh - 400px));max-height:560px}
+}
 .portada-inicio{position:relative}
 .chiles-tit{position:absolute;width:74px;left:calc(50% + 300px);top:58px;transform:rotate(-14deg)}
 @media (max-width:900px){.chiles-tit{display:none}}
