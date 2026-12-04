@@ -19,7 +19,7 @@ function pintar(){
   if(!q||!datos){inp.setAttribute('aria-expanded','false');return;}
   var pal=q.split(/\s+/);
   var res=datos.filter(function(d){return pal.every(function(p){return d.n.indexOf(p)>-1||d.nl.indexOf(p)>-1;});})
-    .map(function(d){var s=d.n.indexOf(q)===0?0:(d.n.indexOf(' '+q)>-1?1:(d.n.indexOf(q)>-1?2:3));return {d:d,s:s+(d.libre?0:0.5)};})
+    .map(function(d){var s=d.n.indexOf(q)===0?0:(d.n.indexOf(' '+q)>-1?1:(d.n.indexOf(q)>-1?2:3));return {d:d,s:s+(d.libre===2?0:d.libre===1?0.25:0.5)};})
     .sort(function(a,b){return a.s-b.s||a.d.t.length-b.d.t.length;}).slice(0,8);
   inp.setAttribute('aria-expanded','true');
   if(!res.length){var n=document.createElement('li');n.className='nada';n.textContent='No encontramos esa receta.';ul.appendChild(n);return;}
@@ -27,7 +27,7 @@ function pintar(){
     var d=x.d,li=document.createElement('li'),a=document.createElement('a');
     li.id='sug-'+i;li.setAttribute('role','option');a.href=enlace(d);a.tabIndex=-1;
     var t=document.createElement('span');t.textContent=d.t;
-    var m=document.createElement('small');m.textContent=d.l+(d.libre?'':' · Próximamente');
+    var m=document.createElement('small');m.textContent=d.l+(d.libre===2?' · Receta completa':d.libre===1?' · Solo la historia':' · Próximamente');
     a.appendChild(t);a.appendChild(m);li.appendChild(a);ul.appendChild(li);
   });
   var li=document.createElement('li'),a=document.createElement('a');li.className='todos';

@@ -113,6 +113,8 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .tarjeta.proxima img{opacity:.92}
 .pronto{display:inline-block;margin-top:8px;font:italic 400 16px/1 Alegreya,Georgia,serif;color:var(--acento)}
 .mas-wrap{text-align:center;margin:28px 0 0}
+.etiqueta{display:inline-block;margin-top:8px;padding:4px 7px;border-radius:3px;border:1px solid var(--borde);background:var(--fondo);color:var(--tenue);font:600 11px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:.03em}
+.etiqueta.con{background:var(--hoja);border-color:var(--hoja);color:var(--sobre-hoja)}
 .original{margin:-6px 0 12px;color:var(--tenue);font-size:16px}
 nav.principal a.insta{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:6px;color:var(--tinta);opacity:.8}
 nav.principal a.insta:hover{opacity:1;color:var(--acento)}
