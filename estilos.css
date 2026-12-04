@@ -67,6 +67,9 @@ h3{font-size:20px;margin:0 0 4px}
 .app p{opacity:.9}
 .app a{color:var(--sobre-hoja)}
 .filtros{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 22px}
+.filtros.tipos{margin-top:-12px}
+.filtros.tipos button{min-height:40px;padding:0 12px;font-size:13px}
+@media (max-width:640px){.filtros.tipos{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.filtros.tipos button{flex:none}}
 .filtros button{font:600 14px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--borde);background:var(--superficie);color:var(--tinta);cursor:pointer}
 .filtros button[aria-pressed=true]{background:var(--hoja);color:var(--sobre-hoja);border-color:var(--hoja)}
 .buscar{width:100%;max-width:420px;padding:12px 16px;border-radius:6px;border:1px solid var(--borde);background:var(--fondo);color:var(--tinta);font:16px -apple-system,"Helvetica Neue",Arial,sans-serif}
@@ -107,7 +110,12 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .episodio p{margin:0 0 14px;color:var(--tenue);font-size:15px;line-height:1.5;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .episodio .acciones{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .episodio .video:empty{display:none}
-@media (max-width:640px){.episodios{grid-template-columns:1fr 1fr;gap:12px}.episodio p,.episodio .acciones .boton:not(.principal){display:none}.episodio .texto{padding:12px}.episodio h2{font-size:16px}.episodio .acciones .boton{padding:0 14px;font-size:14px}}
+.episodio{scroll-margin-top:110px}
+.episodio.abierto{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:flex-start}
+.episodio.abierto .video{flex:0 1 540px;margin:0 auto;padding:12px;min-width:0}
+.episodio.abierto .texto{flex:1 1 260px}
+.episodio.abierto p{display:block;-webkit-line-clamp:unset;overflow:visible}
+@media (max-width:640px){.episodios{grid-template-columns:1fr 1fr;gap:12px}.episodio p{font-size:13px;line-height:1.4;margin-bottom:10px}.episodio:not(.abierto) .acciones .boton:not(.principal){display:none}.episodio.abierto{flex-direction:column}.episodio.abierto .video{flex:none;width:100%;padding:8px 0}.episodio .texto{padding:12px}.episodio h2{font-size:16px}.episodio .acciones .boton{padding:0 14px;font-size:14px}}
 .episodio .video blockquote{margin:0!important;min-width:0!important;width:100%!important}
 .aviso-ig{font:14px/1.5 -apple-system,Arial,sans-serif;color:var(--tenue);margin:0 0 22px}
 .vacio{background:var(--superficie);border:1px solid var(--borde);border-radius:4px;padding:22px;margin-top:8px}
@@ -233,7 +241,7 @@ body:has(.mesa) .sello-giro{bottom:auto;top:92px}
 .alacena-intro .pestanas button{font-size:19px;min-height:44px;padding:6px 2px;white-space:nowrap}
 .mesa-ayuda{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:15;margin:0;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,#14211b 78%,transparent);color:#f1eadc;pointer-events:none;white-space:nowrap}
 .indice-alacena{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (max-width:640px){body:has(.mesa) .sello-giro{display:none}.lienzo{zoom:.7}.mesa-ayuda{top:96px;font-size:12px}.alacena-intro{bottom:12px;padding:8px 14px 4px}.alacena-intro h1{font-size:20px}}
+@media (max-width:640px){body:has(.mesa) .sello-giro{display:none}.lienzo{zoom:.7}.mesa-ayuda{top:96px;font-size:12px}.alacena-intro{bottom:12px;padding:8px 14px 4px}.alacena-intro h1{font-size:20px}.alacena-intro .pestanas{flex-wrap:wrap;justify-content:center;gap:0 14px}.alacena-intro .pestanas button{font-size:16px;min-height:40px}}
 :root{--barro:#8a3b26}
 @media (prefers-color-scheme:dark){:root{--barro:#6b2e1f}}
 .sello-giro{position:fixed;right:18px;bottom:18px;width:108px;height:108px;border-radius:50%;background:var(--hoja);color:var(--sobre-hoja);z-index:30;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);text-decoration:none}
@@ -244,6 +252,9 @@ body:has(.mesa) .sello-giro{bottom:auto;top:92px}
 @media (max-width:640px){.sello-giro{display:none}}
 .sello-giro:hover{background:var(--acento)}
 @keyframes giro{to{transform:rotate(360deg)}}
+/* El sello va en el pie, ya no flota sobre la lectura (auditoría dic-2026) */
+footer.sitio .envoltura .sello-giro{position:relative;inset:auto;display:grid;flex:none;width:96px;height:96px;box-shadow:none;z-index:auto}
+@media (max-width:640px){footer.sitio .envoltura .sello-giro{width:84px;height:84px}}
 @media (prefers-reduced-motion:reduce){.sello-giro .giro,.narrativa svg{animation:none}}
 @media (max-width:640px){.sello-giro{width:84px;height:84px;right:12px;bottom:12px}.sello-giro img{width:30px;height:30px;border-radius:7px}}
 .bienvenida{position:relative}
