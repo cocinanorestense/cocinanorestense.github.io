@@ -232,6 +232,7 @@ body:has(.mesa) .sello-giro{bottom:auto;top:92px}
 .sello-giro text{font:600 10.5px -apple-system,"Helvetica Neue",Arial,sans-serif;fill:currentColor}
 .sello-giro .giro{transform-origin:60px 60px;animation:giro 20s linear infinite}
 .sello-giro img{width:40px;height:40px;border-radius:9px;position:relative}
+@media (max-width:640px){.sello-giro{display:none}}
 .sello-giro:hover{background:var(--acento)}
 @keyframes giro{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.sello-giro .giro,.narrativa svg{animation:none}}
