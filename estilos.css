@@ -154,6 +154,14 @@ section.galeria{margin-top:80px}
 section.dividido .botones{margin-top:4px}
 section.dividido .boton.secundario{background:transparent;color:var(--sobre-hoja);border-color:rgba(241,234,220,.55)}
 .app{margin-top:88px}
+.porciones{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 14px;padding:10px 12px;background:var(--superficie);border:1px solid var(--borde);border-radius:6px}
+.porciones-tit{flex-basis:100%;font:600 14px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--tinta)}
+.porciones button,.porciones input{min-width:44px;height:40px;border:1px solid var(--borde);border-radius:6px;background:var(--fondo);color:var(--tinta);font:700 15px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;cursor:pointer}
+.porciones input{width:72px;text-align:center;cursor:text;-moz-appearance:textfield}
+.porciones input::-webkit-outer-spin-button,.porciones input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.porciones button[aria-pressed=true],.porciones input.activo{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+.porciones input.activo::placeholder{color:var(--fondo)}
+.porciones-nota{flex-basis:100%;margin:2px 0 0;font-size:14px;color:var(--tenue)}
 .aviso{border-left:3px solid var(--acento);padding:8px 14px;background:var(--superficie);font-size:17px}
 .guardadas-link{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:6px;color:var(--tinta);opacity:.8;text-decoration:none}
 .guardadas-link:hover{opacity:1;color:var(--acento)}
