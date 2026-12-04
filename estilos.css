@@ -5,6 +5,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--fondo);color:var(--tinta);font:19px/1.6 Alegreya,Georgia,"Times New Roman",serif}
 a{color:var(--acento)}
 img{max-width:100%;display:block}
+img.portada,.marco img,.ilus img,.marco-foto img{background:#f7f1e3}
 .envoltura{max-width:1080px;margin:0 auto;padding:0 20px}
 .angosta{max-width:700px;margin:0 auto;padding:0 20px}
 header.sitio{border-bottom:1px solid var(--borde)}
