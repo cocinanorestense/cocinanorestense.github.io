@@ -154,6 +154,7 @@ section.galeria{margin-top:80px}
 section.dividido .botones{margin-top:4px}
 section.dividido .boton.secundario{background:transparent;color:var(--sobre-hoja);border-color:rgba(241,234,220,.55)}
 .app{margin-top:88px}
+.aviso{border-left:3px solid var(--acento);padding:8px 14px;background:var(--superficie);font-size:17px}
 .guardadas-link{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:6px;color:var(--tinta);opacity:.8;text-decoration:none}
 .guardadas-link:hover{opacity:1;color:var(--acento)}
 .guardadas-link .n{position:absolute;top:5px;right:3px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--acento);color:#fff;font:700 11px/17px -apple-system,Arial,sans-serif;text-align:center}
