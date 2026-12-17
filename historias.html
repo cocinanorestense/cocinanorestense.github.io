@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historias · Cocina Norestense</title>
+<meta name="description" content="Historias del Noreste: de dónde vienen sus ingredientes, sus lugares y su manera de cocinar.">
+<link rel="canonical" href="https://cocinanorestense.com/historias.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cocina Norestense">
+<meta property="og:title" content="Historias · Cocina Norestense">
+<meta property="og:description" content="Historias del Noreste: de dónde vienen sus ingredientes, sus lugares y su manera de cocinar.">
+<meta property="og:url" content="https://cocinanorestense.com/historias.html">
+<meta property="og:image" content="https://cocinanorestense.com/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cocina Norestense · Comida y cultura del Noreste">
+<meta property="og:locale" content="es_MX">
+<meta name="theme-color" content="#f1eadc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14211b" media="(prefers-color-scheme: dark)">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png?v=b469eaf7">
+<link rel="apple-touch-icon" href="img/icono.png?v=b469eaf7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="estilos.css?v=b3bc5c7c">
+
+</head>
+<body>
+<header class="sitio"><div class="envoltura barra">
+  <nav class="principal izq" aria-label="Secciones"><a href="recetas/index.html"><span>Recetas</span><small>para la mesa</small></a><a href="episodios.html"><span>Episodios</span><small>quién cocina</small></a><a href="historias.html" aria-current="page"><span>Historias</span><small>de dónde viene</small></a><a href="gente.html"><span>Gente</span><small>del Noreste</small></a></nav>
+  <a class="marca-link" href="index.html"><img src="img/icono.png?v=b469eaf7" alt=""><span>Cocina Norestense</span></a>
+  <nav class="principal der" aria-label="Más"><a class="insta" href="https://www.instagram.com/cocina.norestense" target="_blank" rel="noopener" aria-label="Cocina Norestense en Instagram (se abre en otra pestaña)"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a class="guardadas-link" href="guardadas.html" aria-label="Recetas guardadas"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><b class="n" hidden></b></a><button type="button" class="lupa" aria-label="Buscar recetas" aria-expanded="false" aria-controls="buscador"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></nav>
+</div></header>
+<div class="buscador" id="buscador" hidden><div class="caja" role="dialog" aria-label="Buscar recetas">
+<input type="search" placeholder="Busca un platillo o un lugar" aria-label="Buscar recetas" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="sugerencias" aria-autocomplete="list">
+<ul id="sugerencias" role="listbox"></ul>
+<p class="pista">Tip: presiona «/» para buscar desde cualquier página · Esc para cerrar</p>
+</div></div>
+<main class="envoltura">
+<style>
+.hist-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;margin:30px 0 50px}
+.hist-lista a{text-decoration:none;color:var(--tinta);display:block}
+.hist-lista img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:var(--superficie)}
+.hist-lista .k{display:block;font:600 12px/1.2 -apple-system,Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acento);margin-top:12px}
+.hist-lista h2{font-size:23px;line-height:1.15;margin:6px 0 4px}
+.hist-lista p{margin:0;color:var(--tenue);font-size:17px;line-height:1.45}
+.hist-portada{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:end;margin:36px auto 22px;max-width:900px}
+.hist-portada img{border-radius:14px;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--superficie)}
+.hist-portada .k{font:600 13px/1.2 -apple-system,Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acento)}
+.hist-portada h1{font-size:44px;line-height:1.06;margin:.3em 0 .3em}
+.hist-portada .bajada{font-size:21px;color:var(--tenue);margin:0}
+.hist-cuerpo{max-width:700px;margin:0 auto}.hist-pie{max-width:700px;margin:0 auto}
+.hist-cuerpo p{margin:0 0 1.1em}.hist-cuerpo h2{font-size:27px;line-height:1.2;margin:1.7em 0 .5em}.hist-fig{margin:1.8em 0}.hist-fig img{width:100%;height:auto;border-radius:12px;background:var(--superficie)}.hist-fig figcaption{font:13px/1.4 -apple-system,Helvetica,sans-serif;color:var(--tenue);margin-top:6px}
+.hist-cuerpo p.primero::first-letter{float:left;font-size:3.4em;line-height:.85;padding:.06em .08em 0 0;color:var(--acento)}
+.hist-cuerpo .destacado{border-left:3px solid var(--acento);padding:.15em 0 .15em 18px;margin:1.5em 0;font-size:24px;font-style:italic;line-height:1.35}
+.hist-datos{background:var(--superficie);border-radius:12px;padding:16px 20px;margin:1.6em auto;font-size:17px;max-width:700px}
+.hist-datos dt{font-weight:700}.hist-datos dd{margin:0 0 .6em}
+@media (max-width:760px){.hist-lista{grid-template-columns:1fr 1fr;gap:22px 12px}.hist-lista h2{font-size:19px}.hist-lista p{font-size:15px}
+.hist-portada{grid-template-columns:1fr;gap:18px}.hist-portada h1{font-size:34px}}
+</style><p class="kicker" style="margin-top:44px">Historias</p><h1>De dónde viene</h1><p class="entrada">Lo que hay detrás de un ingrediente, un lugar o una forma de cocinar en el Noreste.</p><div class="hist-lista"><a href="historias/oregano-de-higueras.html"><img src="img/historias/oregano-de-higueras-400.webp?v=1dbd0c6f" srcset="img/historias/oregano-de-higueras-400.webp?v=1dbd0c6f 400w, img/historias/oregano-de-higueras.webp?v=415ef2ed 900w" sizes="(max-width:760px) 46vw, 330px" alt="" loading="lazy" decoding="async" width="900" height="1125"><span class="k">Ingrediente · Higueras, Nuevo León</span><h2>El orégano que se baja en burro</h2><p>En dos sierras de Nuevo León crece una planta que no es el orégano de siempre. Se corta de madrugada, se seca a la sombra y baja del cerro a lomo de burro.</p></a><a href="historias/chile-piquin-de-monte.html"><img src="img/historias/chile-piquin-de-monte-400.webp?v=19085063" srcset="img/historias/chile-piquin-de-monte-400.webp?v=19085063 400w, img/historias/chile-piquin-de-monte.webp?v=470aa104 900w" sizes="(max-width:760px) 46vw, 330px" alt="" loading="lazy" decoding="async" width="900" height="1125"><span class="k">Ingrediente · Múzquiz, Coahuila</span><h2>El chile que siembran los pájaros</h2><p>Casi nadie siembra el piquín del Noreste. Crece solo en el monte, y para tenerlo en la mesa alguien tiene que subir por él.</p></a><a href="historias/laguna-madre.html"><img src="img/historias/laguna-madre-400.webp?v=8f5be408" srcset="img/historias/laguna-madre-400.webp?v=8f5be408 400w, img/historias/laguna-madre.webp?v=c8e22af8 900w" sizes="(max-width:760px) 46vw, 330px" alt="" loading="lazy" decoding="async" width="900" height="1125"><span class="k">Lugar · San Fernando, Tamaulipas</span><h2>La laguna que volvió</h2><p>Pasando San Fernando, la tierra se acaba y empieza la Laguna Madre. En Carboneras viven de ella, y cuentan que una vez se fue.</p></a></div>
+</main>
+<footer class="sitio"><div class="envoltura">
+  <div>Cocina Norestense · Monterrey, Nuevo León, México<br><a href="mailto:hola@cocinanorestense.com">hola@cocinanorestense.com</a></div>
+  <div><a href="https://www.instagram.com/cocina.norestense">Instagram</a><a href="alacena.html">La alacena</a><a href="quien.html">Quién hace esto</a><a href="sobre.html">Sobre el proyecto</a><a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a><br>© 2026 Cocina Norestense</div>
+</div></footer>
+
+<script defer src="buscar.js?v=b3bc5c7c" data-raiz=""></script>
+<script defer src="guardadas.js?v=b3bc5c7c" data-raiz=""></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c749fadc26924128876883c7cc240a53"}'></script>
+</body>
+</html>
