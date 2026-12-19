@@ -176,6 +176,9 @@ section.dividido .boton.secundario{background:transparent;color:var(--sobre-hoja
 .guardadas-link .n{position:absolute;top:5px;right:3px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--acento);color:#fff;font:700 11px/17px -apple-system,Arial,sans-serif;text-align:center}
 button.guardar{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;margin:0 0 14px 10px;border:1.5px solid var(--acento);border-radius:6px;background:none;color:var(--acento);font:600 14px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;cursor:pointer}
 button.guardar svg path{fill:none}
+.compartir{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;margin:0 0 14px 10px;border:1.5px solid var(--linea,#ccc);border-radius:6px;background:none;color:var(--tinta);font:600 14px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;cursor:pointer;text-decoration:none}
+.compartir:hover{border-color:var(--acento);color:var(--acento)}
+@media print{header.sitio,footer.sitio,.buscador,.saltar,.guardar,.compartir,.insignia,.galeria,nav{display:none!important}img.portada{max-width:180px;float:right;margin:0 0 10px 14px}body{background:#fff;color:#000;font-size:12pt}a{color:#000;text-decoration:none}main::after{content:"cocinanorestense.com";display:block;margin-top:18px;font-size:10pt;color:#555}}
 button.guardar[aria-pressed=true]{background:var(--acento);color:#fff}
 button.guardar[aria-pressed=true] svg path{fill:currentColor}
 #lista-guardadas{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
