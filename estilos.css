@@ -127,6 +127,8 @@ footer.sitio a{color:var(--tenue);margin-right:16px;display:inline-block;padding
 .original{margin:-6px 0 12px;color:var(--tenue);font-size:16px}
 nav.principal a.insta{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:6px;color:var(--tinta);opacity:.8}
 nav.principal a.insta:hover{opacity:1;color:var(--acento)}
+nav.principal a.idioma{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:6px;font-size:22px;line-height:1;text-decoration:none}
+nav.principal a.idioma:hover{background:rgba(0,0,0,.05)}
 body:has(.portada-inicio){min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 body:has(.portada-inicio) main{flex:1;display:flex;flex-direction:column;justify-content:center}
 body:has(.portada-inicio) .portada-inicio{padding:2vh 0 1.5vh}
