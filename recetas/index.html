@@ -41,7 +41,7 @@
 </div></div>
 <main class="envoltura">
 <p class="kicker" style="margin-top:44px">Del acervo</p><h1>Recetas e historias del Noreste</h1>
-<p class="entrada">2,880 recetas. <a href="../mapa.html">Verlas en el mapa →</a></p>
+<p class="entrada">2,881 recetas. <a href="../mapa.html">Verlas en el mapa →</a></p>
 <input class="buscar" type="search" placeholder="Busca un platillo o un lugar" aria-label="Buscar">
 <div class="filtros" role="group" aria-label="Filtrar por región"><button type="button" aria-pressed="true" data-f="">Todas</button><button type="button" aria-pressed="false" data-f="Nuevo León">Nuevo León</button><button type="button" aria-pressed="false" data-f="Coahuila">Coahuila</button><button type="button" aria-pressed="false" data-f="Tamaulipas">Tamaulipas</button><button type="button" aria-pressed="false" data-f="Texas">Texas</button><button type="button" aria-pressed="false" data-f="Reinterpretaciones">Reinterpretaciones</button><button type="button" aria-pressed="false" data-f="Resto de México">Resto de México</button><button type="button" aria-pressed="false" data-f="Mascogos">Mascogos</button></div>
 <div class="filtros tipos" role="group" aria-label="Filtrar por tipo de platillo"><button type="button" aria-pressed="true" data-c="">De todo</button><button type="button" aria-pressed="false" data-c="cabrito">Cabrito</button><button type="button" aria-pressed="false" data-c="res">Res</button><button type="button" aria-pressed="false" data-c="cerdo">Cerdo</button><button type="button" aria-pressed="false" data-c="aves">Aves</button><button type="button" aria-pressed="false" data-c="pescado">Pescado y mariscos</button><button type="button" aria-pressed="false" data-c="caza">Caza</button><button type="button" aria-pressed="false" data-c="antojitos">Antojitos</button><button type="button" aria-pressed="false" data-c="verduras">Verduras</button><button type="button" aria-pressed="false" data-c="salsas">Salsas</button><button type="button" aria-pressed="false" data-c="panes">Panes</button><button type="button" aria-pressed="false" data-c="dulces">Postres</button><button type="button" aria-pressed="false" data-c="conservas">Conservas</button><button type="button" aria-pressed="false" data-c="bebidas">Bebidas</button></div>
@@ -117,7 +117,7 @@ bs.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;lim=P
 cs.forEach(function(b){b.addEventListener('click',function(){c=b.dataset.c;lim=PAG;cs.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});ap();});});
 q.addEventListener('input',function(){lim=PAG;ap();});
 mas.addEventListener('click',function(){lim+=PAG;ap();});
-fetch('proximas.json?v=d63e4272').then(function(r){return r.json();}).then(function(D){orden=L2.concat(D.map(function(d){return {d:d,t:nz(d[1]+' '+d[2]),el:null};}));ap();}).catch(function(){});
+fetch('proximas.json?v=5841e044').then(function(r){return r.json();}).then(function(D){orden=L2.concat(D.map(function(d){return {d:d,t:nz(d[1]+' '+d[2]),el:null};}));ap();}).catch(function(){});
 })();
 </script>
 </main>
